@@ -1,28 +1,55 @@
-<div align="center">
+<!-- HERO PROFILE CARD -->
+<p align="center">
+  <a href="https://rifkyseptianarizki.web.id/">
+    <img src="./assets/hero-card.png" width="100%" alt="Rifky Septiana Rizki" />
+  </a>
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14171c,100:2b313a&height=180&section=header&text=Rifky%20Septiana%20Rizki&fontSize=38&fontAlignY=38&animation=twinkling&fontColor=f0f6fc" width="100%" />
+<div align="left">
 
-  <h3>Full-Stack Developer & Quality Engineer</h3>
+### Tech Stack
 
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=RifkySeptianaRizki&label=Profile%20Views&color=2b313a&style=flat-square" alt="Profile Views" />
-    <a href="https://github.com/RifkySeptianaRizki?tab=followers"><img src="https://img.shields.io/github/followers/RifkySeptianaRizki?style=flat-square&color=24292f&logo=github&label=Followers" alt="Followers" /></a>
-    <a href="https://github.com/RifkySeptianaRizki?tab=repositories"><img src="https://img.shields.io/badge/Repositories-37-2b313a?style=flat-square&logo=github" alt="Repositories" /></a>
-  </p>
+**Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile" />
+</p>
 
-  > *"Simplicity is about subtracting the obvious and adding the meaningful."*
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="Frontend" />
+</p>
+
+**Backend & Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,go,supabase" alt="Backend &amp; Database" />
+</p>
+
+**Tools & Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" alt="Tools &amp; Design" />
+</p>
 
 </div>
 
 ---
 
-### 🧰 Tech Stack
+<div align="left">
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,supabase,nodejs,go,php,html,css,git&theme=dark" alt="Tech Stack" />
+### Reach Me
+
+<p>
+  <a href="mailto:rifkiseptianarizki@gmail.com">
+    <img src="https://img.shields.io/badge/email-rifkiseptianarizki%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
+  </a>
+  <a href="https://rifkyseptianarizki.web.id/">
+    <img src="https://img.shields.io/badge/portfolio-rifkyseptianarizki.web.id-c2410c?style=flat-square&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
+  </a>
+  <a href="https://instagram.com/rifkyseptianarizki">
+    <img src="https://img.shields.io/badge/instagram-%40rifkyseptianarizki-161b22?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=0d1117" alt="Instagram" />
   </a>
 </p>
+
+</div>
 
 ---
 
@@ -34,5 +61,5 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
+  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border_color=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
 </p>
