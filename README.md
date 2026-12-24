@@ -44,16 +44,10 @@
 
 ### 📊 Activity & Stats
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" width="49%" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
