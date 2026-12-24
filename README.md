@@ -18,23 +18,7 @@
 
 ### 🧰 Tech Stack
 
-<table width="100%">
-  <tr>
-    <td width="28%"><b>Frontend & UI</b></td>
-    <td>TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML, CSS</td>
-  </tr>
-  <tr>
-    <td><b>Backend & Data</b></td>
-    <td>Node.js, Go (Golang), Supabase, PHP, REST APIs, Midtrans</td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>Git, GitHub, VS Code</td>
-  </tr>
-</table>
-
 <p align="center">
-  <br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,supabase,nodejs,go,php,html,css,git&theme=dark" alt="Tech Stack" />
   </a>
@@ -45,8 +29,8 @@
 ### 📊 Activity & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&rank_icon=github&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
