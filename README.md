@@ -5,27 +5,35 @@
   </a>
 </p>
 
-<div align="left">
+<div align="center">
+
+> *"Simplicity is about subtracting the obvious and adding the meaningful."*
+
+</div>
+
+---
+
+<div align="center">
 
 ### Tech Stack
 
 **Mobile**
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile" />
 </p>
 
 **Frontend**
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="Frontend" />
 </p>
 
 **Backend & Database**
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=laravel,nodejs,go,supabase" alt="Backend &amp; Database" />
 </p>
 
 **Tools & Design**
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" alt="Tools &amp; Design" />
 </p>
 
@@ -33,11 +41,28 @@
 
 ---
 
-<div align="left">
+<div align="center">
+
+### Activity & Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&rank_icon=github&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
 
 ### Reach Me
 
-<p>
+<p align="center">
   <a href="mailto:rifkiseptianarizki@gmail.com">
     <img src="https://img.shields.io/badge/email-rifkiseptianarizki%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
   </a>
@@ -50,16 +75,3 @@
 </p>
 
 </div>
-
----
-
-### 📊 Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&rank_icon=github&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border_color=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
-</p>
