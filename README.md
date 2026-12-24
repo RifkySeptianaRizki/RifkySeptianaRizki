@@ -2,7 +2,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14171c,100:2b313a&height=180&section=header&text=Rifky%20Septiana%20Rizki&fontSize=38&fontAlignY=38&animation=twinkling&fontColor=f0f6fc" width="100%" />
 
-  <h3>Fullstack Developer & Quality Engineer</h3>
+  <h3>Full-Stack Developer & Quality Engineer</h3>
 
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=RifkySeptianaRizki&label=Profile%20Views&color=2b313a&style=flat-square" alt="Profile Views" />
@@ -47,14 +47,14 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RifkySeptianaRizki&theme=github_dark" alt="GitHub Stats" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=RifkySeptianaRizki&show_icons=true&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&border_radius=6" alt="GitHub Stats" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RifkySeptianaRizki&theme=github_dark" alt="Top Languages" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RifkySeptianaRizki&layout=compact&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=8b949e&border_radius=6" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&hide_border=true" alt="GitHub Streak" width="100%" />
+  <img src="https://streak-stats.demolab.com/?user=RifkySeptianaRizki&background=161b22&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&border_radius=6" alt="GitHub Streak" width="100%" />
 </p>
