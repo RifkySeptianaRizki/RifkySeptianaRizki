@@ -1,61 +1,102 @@
-<svg id="gh-dark-mode-only" width="360" height="210" xmlns="http://www.w3.org/2000/svg">
+<svg id="gh-dark-mode-only" width="380" height="214" xmlns="http://www.w3.org/2000/svg">
 <style>
 svg {
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   font-size: 14px;
-  line-height: 21px;
+  line-height: 20px;
 }
 
 #background {
-  width: calc(100% - 10px);
-  height: calc(100% - 10px);
-  fill: white;
-  stroke: rgb(225, 228, 232);
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+  fill: #ffffff;
+  stroke: #d0d7de;
   stroke-width: 1px;
   rx: 6px;
   ry: 6px;
 }
 
 #gh-dark-mode-only:target #background {
-  fill: #0d1117;
-  stroke-width: 0.5px;
+  fill: #161b22;
+  stroke: #30363d;
+  stroke-width: 1px;
 }
 
-foreignObject {
-  width: calc(100% - 10px - 32px);
-  height: calc(100% - 10px - 24px);
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #d8dee4;
 }
 
-h2 {
-  margin-top: 0;
-  margin-bottom: 0.75em;
-  line-height: 24px;
-  font-size: 16px;
+#gh-dark-mode-only:target .header {
+  border-bottom-color: #21262d;
+}
+
+.title {
+  font-size: 14px;
   font-weight: 600;
-  color: rgb(36, 41, 46);
-  fill: rgb(36, 41, 46);
+  color: #1f2328;
+  letter-spacing: -0.01em;
 }
 
-#gh-dark-mode-only:target h2 {
-  color: #c9d1d9;
-  fill: #c9d1d9;
+#gh-dark-mode-only:target .title {
+  color: #e6edf3;
+}
+
+.subtitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: #656d76;
+}
+
+#gh-dark-mode-only:target .subtitle {
+  color: #8b949e;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  overflow: hidden;
+  background-color: #eaeef2;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+#gh-dark-mode-only:target .progress {
+  background-color: rgba(110, 118, 129, 0.25);
+}
+
+.progress-item {
+  outline: 1.5px solid #ffffff;
+  border-collapse: collapse;
+}
+
+#gh-dark-mode-only:target .progress-item {
+  outline: 1.5px solid #161b22;
 }
 
 ul {
   list-style: none;
   padding-left: 0;
-  margin-top: 0;
-  margin-bottom: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
 }
 
 li {
   display: inline-flex;
-  font-size: 12px;
-  margin-right: 1ch;
+  font-size: 11.5px;
+  line-height: 16px;
   align-items: center;
-  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transform: translateX(-500%);
-  animation: slideIn 2s ease-in-out forwards;
+  animation: slideIn 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes slideIn {
@@ -65,57 +106,33 @@ li {
 }
 
 div.ellipsis {
-  height: 176px;
+  height: 182px;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .octicon {
-  fill: rgb(88, 96, 105);
-  margin-right: 0.5ch;
-  vertical-align: top;
+  fill: #656d76;
+  margin-right: 6px;
+  flex-shrink: 0;
 }
 
 #gh-dark-mode-only:target .octicon {
-  color: #8b949e;
   fill: #8b949e;
-}
-
-.progress {
-  display: flex;
-  height: 8px;
-  overflow: hidden;
-  background-color: rgb(225, 228, 232);
-  border-radius: 6px;
-  outline: 1px solid transparent;
-  margin-bottom: 1em;
-}
-
-#gh-dark-mode-only:target .progress {
-  background-color: rgba(110, 118, 129, 0.4);
-}
-
-.progress-item {
-  outline: 2px solid rgb(225, 228, 232);
-  border-collapse: collapse;
-}
-
-#gh-dark-mode-only:target .progress-item {
-  outline: 2px solid #393f47;
 }
 
 .lang {
   font-weight: 600;
-  margin-right: 4px;
-  color: rgb(36, 41, 46);
+  margin-right: 5px;
+  color: #1f2328;
 }
 
 #gh-dark-mode-only:target .lang {
-  color: #c9d1d9;
+  color: #e6edf3;
 }
 
 .percent {
-  color: rgb(88, 96, 105)
+  color: #57606a;
+  font-variant-numeric: tabular-nums;
 }
 
 #gh-dark-mode-only:target .percent {
@@ -123,12 +140,14 @@ div.ellipsis {
 }
 </style>
 <g>
-<rect x="5" y="5" id="background" />
-<g>
-<foreignObject x="21" y="17" width="318" height="176">
+<rect x="1" y="1" id="background" />
+<foreignObject x="18" y="16" width="344" height="182">
 <div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
 
-<h2>Languages Used (By File Size)</h2>
+<div class="header">
+  <span class="title">Most Used Languages</span>
+  <span class="subtitle">By File Size</span>
+</div>
 
 <div>
 <span class="progress">
@@ -486,6 +505,5 @@ div.ellipsis {
 
 </div>
 </foreignObject>
-</g>
 </g>
 </svg>
