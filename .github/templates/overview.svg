@@ -116,7 +116,7 @@ td.value {
 
 <div class="header">
   <span class="title">GitHub Statistics</span>
-  <span class="subtitle">@{{ name }}</span>
+  <span class="subtitle">{{ name }}</span>
 </div>
 
 <table>
