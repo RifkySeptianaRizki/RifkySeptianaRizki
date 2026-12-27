@@ -46,8 +46,10 @@
 ### Activity & Stats
 
 <p align="center">
-  <img src="./generated/overview.svg" alt="GitHub Stats" height="165" />
-  <img src="./generated/languages.svg" alt="Top Languages" height="165" />
+  <img src="./generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats" height="165" />
+  <img src="./generated/overview.svg#gh-light-mode-only" alt="GitHub Stats" height="165" />
+  <img src="./generated/languages.svg#gh-dark-mode-only" alt="Top Languages" height="165" />
+  <img src="./generated/languages.svg#gh-light-mode-only" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
