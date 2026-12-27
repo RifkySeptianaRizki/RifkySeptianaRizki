@@ -1,7 +1,7 @@
 <!-- HERO PROFILE CARD -->
 <p align="center">
   <a href="https://rifkyseptianarizki.web.id/">
-    <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/assets/hero-banner.webp?v=3" width="100%" alt="Rifky Septiana Rizki" />
+    <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/assets/hero-banner.webp?v=4" width="100%" alt="Rifky Septiana Rizki" />
   </a>
 </p>
 
