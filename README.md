@@ -46,10 +46,10 @@
 ### Activity & Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=5#gh-dark-mode-only" alt="GitHub Stats" height="205" />
-  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=5#gh-light-mode-only" alt="GitHub Stats" height="205" />
-  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=5#gh-dark-mode-only" alt="Top Languages" height="205" />
-  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=5#gh-light-mode-only" alt="Top Languages" height="205" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=6#gh-dark-mode-only" alt="GitHub Stats" width="49%" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=6#gh-light-mode-only" alt="GitHub Stats" width="49%" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=6#gh-dark-mode-only" alt="Top Languages" width="49%" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=6#gh-light-mode-only" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
