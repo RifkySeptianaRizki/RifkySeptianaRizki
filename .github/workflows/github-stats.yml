@@ -26,7 +26,9 @@ jobs:
 
       - name: Build jstrieb/github-stats
         working-directory: /tmp/github-stats
-        run: zig build
+        run: |
+          sed -i 's/\.ok => {},/.ok, .no_content => {},/' src/statistics.zig
+          zig build
 
       - name: Generate stats SVGs
         working-directory: /tmp/github-stats
