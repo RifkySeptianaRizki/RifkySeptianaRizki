@@ -38,7 +38,9 @@ jobs:
           SILENT: "true"
           MAX_RETRIES: 5
         run: |
-          ./zig-out/bin/github-stats
+          ./zig-out/bin/github-stats \
+            --overview-template "${GITHUB_WORKSPACE}/.github/templates/overview.svg" \
+            --languages-template "${GITHUB_WORKSPACE}/.github/templates/languages.svg"
           mkdir -p "${GITHUB_WORKSPACE}/generated"
           cp -f overview.svg languages.svg "${GITHUB_WORKSPACE}/generated/"
 
