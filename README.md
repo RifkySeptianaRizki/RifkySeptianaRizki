@@ -46,10 +46,10 @@
 ### Activity & Stats
 
 <p align="center">
-  <img src="./generated/overview.svg?v=3#gh-dark-mode-only" alt="GitHub Stats" height="190" />
-  <img src="./generated/overview.svg?v=3#gh-light-mode-only" alt="GitHub Stats" height="190" />
-  <img src="./generated/languages.svg?v=3#gh-dark-mode-only" alt="Top Languages" height="190" />
-  <img src="./generated/languages.svg?v=3#gh-light-mode-only" alt="Top Languages" height="190" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=4#gh-dark-mode-only" alt="GitHub Stats" height="190" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/overview.svg?v=4#gh-light-mode-only" alt="GitHub Stats" height="190" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=4#gh-dark-mode-only" alt="Top Languages" height="190" />
+  <img src="https://raw.githubusercontent.com/RifkySeptianaRizki/RifkySeptianaRizki/main/generated/languages.svg?v=4#gh-light-mode-only" alt="Top Languages" height="190" />
 </p>
 
 <p align="center">
